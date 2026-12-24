@@ -16,6 +16,7 @@
 		52F046282C096F87002A00C9 /* CXProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F046272C096F87002A00C9 /* CXProvider.swift */; };
 		52F0462C2C096FED002A00C9 /* CallingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F0462A2C096FDA002A00C9 /* CallingViewController.swift */; };
 		52F0462E2C097039002A00C9 /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F0462D2C097039002A00C9 /* ConnectionManager.swift */; };
+		DC179F1DCA602F049E5A1536 /* SampleUsers.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */; };
 		52F0463E2C0972D2002A00C9 /* CallInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F0463D2C0972D2002A00C9 /* CallInfo.swift */; };
 		52F0463F2C0986A0002A00C9 /* CallingViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 52F0462B2C096FDA002A00C9 /* CallingViewController.xib */; };
 		52F046412C09878F002A00C9 /* SignInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F046402C09878E002A00C9 /* SignInViewController.swift */; };
@@ -46,6 +47,7 @@
 		52F0462A2C096FDA002A00C9 /* CallingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallingViewController.swift; sourceTree = "<group>"; };
 		52F0462B2C096FDA002A00C9 /* CallingViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CallingViewController.xib; sourceTree = "<group>"; };
 		52F0462D2C097039002A00C9 /* ConnectionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionManager.swift; sourceTree = "<group>"; };
+		C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleUsers.swift; sourceTree = "<group>"; };
 		52F0463D2C0972D2002A00C9 /* CallInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallInfo.swift; sourceTree = "<group>"; };
 		52F046402C09878E002A00C9 /* SignInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInViewController.swift; sourceTree = "<group>"; };
 		52F046422C098A78002A00C9 /* CallsChatSample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallsChatSample.entitlements; sourceTree = "<group>"; };
@@ -99,6 +101,7 @@
 				52F046242C096F61002A00C9 /* Call */,
 				52F0460D2C096D34002A00C9 /* AppDelegate.swift */,
 				52F0462D2C097039002A00C9 /* ConnectionManager.swift */,
+				C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */,
 				52F0460F2C096D34002A00C9 /* SceneDelegate.swift */,
 				52F046402C09878E002A00C9 /* SignInViewController.swift */,
 				52F0464A2C098F66002A00C9 /* GroupChannel */,
@@ -269,6 +272,7 @@
 				52F0464E2C098F66002A00C9 /* UserInfoTitleView.swift in Sources */,
 				52F046282C096F87002A00C9 /* CXProvider.swift in Sources */,
 				52F0462E2C097039002A00C9 /* ConnectionManager.swift in Sources */,
+				DC179F1DCA602F049E5A1536 /* SampleUsers.swift in Sources */,
 				52F0464C2C098F66002A00C9 /* MySettingsCell.swift in Sources */,
 				52F0460E2C096D34002A00C9 /* AppDelegate.swift in Sources */,
 				52F046102C096D34002A00C9 /* SceneDelegate.swift in Sources */,

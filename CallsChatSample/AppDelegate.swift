@@ -32,6 +32,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             SBUModuleSet.GroupChannelModule.ListComponent = CustomListComponent.self
             SBUModuleSet.GroupChannelListModule.ListComponent = CustomChannelListComponent.self
             SBUViewControllerSet.GroupChannelViewController = CustomGroupChannelViewController.self
+            SampleUsers.useInUserSelection()
         }
         
         self.initializeRemoteNotification()
